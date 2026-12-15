@@ -34,7 +34,7 @@ h1, h2, h3 {
 }
 
 .container { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
-.section { padding: 88px 0 0; }
+.section { padding-top: 88px; } /* top only, so it keeps .container's side padding */
 .section-head {
   display: flex; flex-wrap: wrap; justify-content: space-between;
   align-items: flex-end; gap: 16px; margin-bottom: 32px;
@@ -379,7 +379,7 @@ html:has(.cart-drawer[open]) { overflow: hidden; }
 .site-footer nav a { padding: 10px 0; }
 .footer-mark { display: flex; justify-content: center; padding-bottom: 40px; }
 .footer-mark img { width: 64px; height: auto; }
-.page-title { padding: 64px 0 0; }.page-title h1 { font-size: clamp(44px, 6vw, 80px); font-weight: 800; }
+.page-title { padding-top: 64px; }.page-title h1 { font-size: clamp(44px, 6vw, 80px); font-weight: 800; }
 
 @media (max-width: 600px) {
   .book { padding: 32px 22px; }
