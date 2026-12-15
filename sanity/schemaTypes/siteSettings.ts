@@ -45,8 +45,20 @@ export const siteSettings = defineType({
       name: "booking",
       type: "object",
       group: "booking",
-      description: "Bullet points next to the gig request form.",
+      description: "Text next to the gig request form. Set length, travel area, and rates show as bullet points.",
       fields: [
+        defineField({
+          name: "heading",
+          type: "string",
+          description: 'If left empty, shows "Book us for your event".',
+        }),
+        defineField({
+          name: "text",
+          title: "Intro text",
+          type: "text",
+          rows: 3,
+          description: "Shown under the heading. If left empty, the standard text is used.",
+        }),
         defineField({ name: "setLength", title: "Set length", type: "string" }),
         defineField({ name: "travelArea", title: "Travel area", type: "string" }),
         defineField({ name: "rates", type: "string" }),

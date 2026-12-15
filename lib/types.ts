@@ -88,6 +88,8 @@ export type Site = {
     tiktok?: string;
   };
   booking: {
+    heading?: string;
+    text?: string; // intro under the heading
     setLength?: string;
     travelArea?: string;
     rates?: string;

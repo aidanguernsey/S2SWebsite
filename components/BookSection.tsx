@@ -18,8 +18,8 @@ export async function BookSection({
       {compactOnMobile && (
         <section className="container book-compact">
           <div>
-            <h2>Book us</h2>
-            <p>Birthdays, campus events, other events you might be hosting!</p>
+            <h2>{booking.heading || "Book us"}</h2>
+            <p>{booking.text || "Birthdays, campus events, other events you might be hosting!"}</p>
             <Link href="/book" className="btn btn-accent">
               Request a gig
             </Link>
@@ -30,11 +30,11 @@ export async function BookSection({
         <div className="book">
           <div>
             <Heading style={{ fontSize: "clamp(36px, 5vw, 52px)", fontWeight: 800 }}>
-              Book us for your event
+              {booking.heading || "Book us for your event"}
             </Heading>
             <p style={{ fontSize: 18 }}>
-              Birthdays, campus events, other events you might be hosting! Tell us
-              about it and our business manager will get back to you.
+              {booking.text ||
+                "Birthdays, campus events, other events you might be hosting! Tell us about it and our business manager will get back to you."}
             </p>
             {details.length > 0 && (
               <ul>
