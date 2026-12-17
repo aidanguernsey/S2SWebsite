@@ -161,6 +161,10 @@ Check with your student activities office about how student organizations may co
 3. Add the environment variables above.
 4. Every push to `main` redeploys the site automatically.
 
+## Accounts and officer handoffs
+
+[TRANSFER.md](TRANSFER.md) lists which account owns each service the site uses (GitHub, Vercel, Sanity, Resend, Fourthwall, and the Google Form, Sheets and scripts). It also has step-by-step instructions for moving all of them to the group account, s2s@miamioh.edu, and what to update each year when officers change.
+
 ## Roadmap ideas
 
 - Admin page for gig requests with statuses (new / contacted / booked / declined), backed by a database such as Supabase.
